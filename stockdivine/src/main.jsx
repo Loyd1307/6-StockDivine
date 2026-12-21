@@ -1,10 +1,10 @@
 import { createRoot } from 'react-dom/client'
-import Header from './composants/Header.jsx'
+import Sidebar from './composants/Sidebar.jsx'
 
 const App = () => {
   return (
     <div>
-      <Header />
+      <Sidebar />
     </div>
   )
 }

@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: monserrat, sans-serif;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* The side navigation menu */
+.sidebar {
+  margin: 0;
+  padding: 20px;
+  width: 250px;
+  background-color: black;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+
+  /* Sidebar links */
+  a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+
+    /* Active/current link */
+    &.active {
+      background-color: #04AA6D;
+      color: grey;
+    }
+
+    /* Links on mouse-over */
+    &:hover:not(.active) {
+      background-color: #555;
+      color: grey;
+    }
+
+    & .icon {
+      margin-right: 10px;
+    }
+
+    /* Responsive: screens less than 700px */
+    @media screen and (max-width: 700px) {
+      float: left;
+    }
+
+    /* Responsive: screens less than 400px */
+    @media screen and (max-width: 400px) {
+      text-align: center;
+      float: none;
+    }
+  }
+
+  /* Responsive: screens less than 700px */
+  @media screen and (max-width: 700px) {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+}
+
+/* Page content */
+div.content {
+  margin-left: 200px;
+  padding: 1px 16px;
+  height: 1000px;
+
+  /* Responsive: screens less than 700px */
+  @media screen and (max-width: 700px) {
+    margin-left: 0;
+  }
+}
