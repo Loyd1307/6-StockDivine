@@ -1,15 +1,9 @@
 import { createRoot } from 'react-dom/client'
-import Sidebar from './composants/Sidebar.jsx'
-import Header from './composants/Header.jsx'
+import App from './app.jsx'
+import { BrowserRouter } from 'react-router'
 
-const App = () => {
-  return (
-    <div>
-      <Sidebar />
-      <Header />
-    </div>
-  )
-}
-
-const root = createRoot(document.getElementById('root'))
-root.render(<App />)
+createRoot(document.getElementById('root')).render(
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+)
