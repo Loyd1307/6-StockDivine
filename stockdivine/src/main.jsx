@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client'
+import Header from './composants/Header.jsx'
 
 const App = () => {
   return (
