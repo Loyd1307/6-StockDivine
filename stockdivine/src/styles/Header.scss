@@ -1,0 +1,35 @@
+.search-bar {
+  background-color: black;
+  padding: 10px;
+  color: white;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 20px;
+  padding-right: 50px;
+
+    input[type="text"] {
+        width: 20%;
+        padding: 10px;
+        border: none;
+        border-radius: 4px;
+        color: black;
+    }
+
+    a {
+        font-size: 20px;
+        padding: 10px;
+
+    /* Active/current link */
+        &.active {
+        background-color: #04AA6D;
+        color: grey;
+        }
+
+    /* Links on mouse-over */
+        &:hover:not(.active) {
+        background-color: #555;
+        color: grey;
+        }
+    }
+}
