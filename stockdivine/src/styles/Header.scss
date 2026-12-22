@@ -1,5 +1,7 @@
+$primary-color: rgb(15, 16, 65);
+
 .search-bar {
-  background-color: rgb(15, 16, 65);
+  background: linear-gradient(to right, $primary-color, #244885);
   padding: 10px;
   color: white;
   display: flex;
@@ -9,7 +11,7 @@
   padding-right: 50px;
   padding-top: 20px;
   padding-bottom: 20px;
-  border-radius: 10px;
+  margin-left: 300px;
 
     input[type="text"] {
         width: 20%;
