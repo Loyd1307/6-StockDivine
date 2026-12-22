@@ -1,3 +1,5 @@
+import "../styles/StateCard.scss";
+
 const StatCard = ({
   title,
   value,

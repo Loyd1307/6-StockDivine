@@ -22,8 +22,9 @@ $primary-color: rgb(15, 16, 65);
     }
 
     a {
-        font-size: 20px;
-        padding: 10px;
+        font-size: 25px;
+        color: white;
+        padding: 22px;
 
     /* Active/current link */
         &.active {
@@ -33,8 +34,8 @@ $primary-color: rgb(15, 16, 65);
 
     /* Links on mouse-over */
         &:hover:not(.active) {
-        background-color: #555;
-        color: grey;
+        background-color: white;
+         color: $primary-color;
         }
     }
 }

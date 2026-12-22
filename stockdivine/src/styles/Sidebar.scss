@@ -3,8 +3,7 @@ $primary-color: rgb(15, 16, 65);
 * {
   box-sizing: border-box;
   margin: 0;
-  padding: 0;
-  color: white;
+  padding: 0; 
   font-family: monserrat, sans-serif;
 }
 
@@ -28,6 +27,7 @@ h1 {
   margin: 0;
   padding: 20px;
   width: 300px;
+  color: white;
   background-color: rgb(15, 16, 65);
   position: fixed;
   height: 100%;
@@ -37,8 +37,9 @@ h1 {
   a {
     display: block;
     color: white;
-    padding: 16px;
+    padding: 30px;
     text-decoration: none;
+    font-size: 20px;
 
     /* Active/current link */
     &.active {
@@ -48,8 +49,8 @@ h1 {
 
     /* Links on mouse-over */
     &:hover:not(.active) {
-      background-color: #555;
-      color: grey;
+      background-color: white;
+      color: $primary-color;
     }
 
     & .icon {

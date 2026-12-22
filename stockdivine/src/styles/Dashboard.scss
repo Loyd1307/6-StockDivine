@@ -3,16 +3,19 @@ $primary-color: rgb(15, 16, 65);
 .dashboard {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 3rem;
   padding: 2rem;
-  color: black;
+  color: $primary-color;
   margin-left: 300px;
-  text-align: center;
-  background: linear-gradient(to right, $primary-color, #244885);
 
   p {
-    font-size: 2rem;
+    font-size: 1.25rem;
     margin: 0;
-    font-weight: bold;
   }
+}
+
+.dashboard__stats {
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: repeat(4, 1fr);
 }

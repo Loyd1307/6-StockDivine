@@ -47,21 +47,22 @@ const stats = [
   }
 ];
 
-{stats.map((stat) => (
-  <StatCard
-    key={stat.title}
-    {...stat}
-  />
-))}
-
 const Dashboard = () => {
-
   return (
     <div className="dashboard">
+      <h2>Bienvenue Admin StockDivine</h2>
       <p>Tableau de bord</p>
+
+      <section className="dashboard__stats">
+        {stats.map((stat) => (
+          <StatCard
+            key={stat.title}
+            {...stat}
+          />
+        ))}
+      </section>
     </div>
   );
-
 };
 
 export default Dashboard;
