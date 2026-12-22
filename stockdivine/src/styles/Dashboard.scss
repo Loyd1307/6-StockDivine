@@ -7,6 +7,14 @@ $primary-color: rgb(15, 16, 65);
   padding: 2rem;
   color: $primary-color;
   margin-left: 300px;
+  border-radius: 12px;
+}
+
+.dashboard__welcome {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.2rem;
 
   p {
     font-size: 1.25rem;
@@ -15,7 +23,7 @@ $primary-color: rgb(15, 16, 65);
 }
 
 .dashboard__stats {
-  display: grid;
-  gap: 3rem;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  gap: 1.25rem;
+  justify-content: space-evenly;
 }

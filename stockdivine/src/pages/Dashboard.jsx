@@ -2,8 +2,10 @@ import {
   Package,
   Boxes,
   Euro,
-  TriangleAlert
+  TriangleAlert,
 } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faHouse } from "@fortawesome/free-solid-svg-icons";
 
 import StatCard from "../composants/StateCard.jsx";
 import "../styles/Dashboard.scss";
@@ -15,7 +17,7 @@ const stats = [
     icon: Package,
     color: "#2563EB",
     background: "#DBEAFE",
-    trend: "+2",
+    trend: "- 2",
     description: "Références enregistrées"
   },
   {
@@ -24,7 +26,7 @@ const stats = [
     icon: Boxes,
     color: "#059669",
     background: "#D1FAE5",
-    trend: "+24",
+    trend: "+ 24",
     description: "Unités disponibles"
   },
   {
@@ -33,7 +35,7 @@ const stats = [
     icon: Euro,
     color: "#7C3AED",
     background: "#EDE9FE",
-    trend: "+3 %",
+    trend: "+ 3 %",
     description: "Valeur de l'inventaire"
   },
   {
@@ -42,7 +44,7 @@ const stats = [
     icon: TriangleAlert,
     color: "#EA580C",
     background: "#FFEDD5",
-    trend: null,
+    trend: " ",
     description: "Produits à surveiller"
   }
 ];
@@ -51,7 +53,10 @@ const Dashboard = () => {
   return (
     <div className="dashboard">
       <h2>Bienvenue Admin StockDivine</h2>
-      <p>Tableau de bord</p>
+      <div className="dashboard__welcome">
+        <FontAwesomeIcon icon={faHouse} />
+        <p>Tableau de bord</p>
+      </div>
 
       <section className="dashboard__stats">
         {stats.map((stat) => (

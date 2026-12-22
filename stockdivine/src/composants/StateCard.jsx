@@ -10,41 +10,52 @@ const StatCard = ({
   description
 }) => {
   return (
-    <article className="stat-card">
+    
+<article className="stat-card">
 
-      <div className="stat-card__top">
-        <div
-          className="stat-card__icon"
-          style={{
-            color: color,
-            backgroundColor: background
-          }}
-        >
-          <Icon size={22} />
-        </div>
+  <div className="stat-card__top">
 
-        {trend && (
-          <span className="stat-card__trend">
-            {trend}
-          </span>
-        )}
-      </div>
+    <div
+      className="stat-card__icon"
+      style={{
+        color: color,
+        backgroundColor: background
+      }}
+    >
+      <Icon size={22} />
+    </div>
 
-      <div className="stat-card__content">
-        <p className="stat-card__title">
-          {title}
-        </p>
+  
+    <p className="stat-card__title">
+      {title}
+    </p>
 
-        <h2 className="stat-card__value">
-          {value}
-        </h2>
 
-        <p className="stat-card__description">
-          {description}
-        </p>
-      </div>
+    {trend && (
+  <span
+    className={`stat-card__trend ${
+      trend.startsWith("-") ? "negative" : "positive"
+    }`}
+  >
+    {trend}
+  </span>
+)}
 
-    </article>
+  </div>
+  <div className="stat-card__content">
+
+    <h2 className="stat-card__value">
+      {value}
+    </h2>
+
+    <p className="stat-card__description">
+      {description}
+    </p>
+
+  </div>
+
+</article>
+
   );
 };
 
