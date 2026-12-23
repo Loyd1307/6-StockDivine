@@ -1,5 +1,10 @@
 $primary-color: rgb(15, 16, 65);
 
+p {
+    font-size: 1.25rem;
+    margin: 0;
+    color: $primary-color;}
+
 .dashboard {
   display: flex;
   flex-direction: column;
@@ -15,15 +20,33 @@ $primary-color: rgb(15, 16, 65);
   align-items: center;
   gap: 1rem;
   font-size: 1.2rem;
-
-  p {
-    font-size: 1.25rem;
-    margin: 0;
-  }
 }
 
 .dashboard__stats {
   display: flex;
   gap: 1.25rem;
   justify-content: space-evenly;
+}
+
+.dashboard__box {
+   display: flex;
+  gap: 1.25rem;
+  width: 100%;
+  align-items: stretch;
+  margin-block: 1.25rem;
+}
+
+.dashboard__chart {
+  flex: 1;
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+@media (max-width: 900px) {
+  .dashboard__charts {
+    flex-direction: column;
+  }
 }

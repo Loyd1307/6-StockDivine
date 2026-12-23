@@ -10,6 +10,11 @@ import { faHouse } from "@fortawesome/free-solid-svg-icons";
 import StatCard from "../composants/StateCard.jsx";
 import "../styles/Dashboard.scss";
 
+import StockMovementsChart from "../composants/StockMovements.jsx";
+import TopSellingProducts from "../composants/TopSelling.jsx";
+import initialData from "../data/data.json";
+
+
 const stats = [
   {
     title: "Total produits",
@@ -66,6 +71,20 @@ const Dashboard = () => {
           />
         ))}
       </section>
+      <div className="dashboard__box">
+        <div className="dashboard__chart">
+        <StockMovementsChart
+          movements={initialData.movements}
+        />
+        </div>
+
+        <div className="dashboard__chart">
+          <TopSellingProducts
+            products={initialData.products}
+            movements={initialData.movements}
+          />
+        </div>
+      </div>
     </div>
   );
 };

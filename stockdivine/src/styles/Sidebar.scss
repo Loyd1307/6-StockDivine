@@ -26,14 +26,17 @@ h1 {
 .sidebar {
   margin: 0;
   padding: 20px;
-  width: 300px;
+  width: 290px;
   color: white;
   background-color: rgb(15, 16, 65);
   position: fixed;
   height: 100%;
   overflow: auto;
 
-  /* Sidebar links */
+  p {
+    color: white;
+  }
+
   a {
     display: block;
     color: white;
