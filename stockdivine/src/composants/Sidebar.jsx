@@ -15,8 +15,6 @@ const Sidebar = () => {
       <NavLink
         to="/activity" className="sidebar__link"><FontAwesomeIcon icon={faChartLine} className="icon" />Activité
       </NavLink>
-      <a href="#notifications"><FontAwesomeIcon icon={faBell} className="icon" />Notifications</a>
-      <a href="#about" className="split"><FontAwesomeIcon icon={faCircleInfo} className="icon" />Aide</a>
     </div>
   )
 }
