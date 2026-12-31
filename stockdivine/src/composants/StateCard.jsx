@@ -31,12 +31,8 @@ const StatCard = ({
     </p>
 
 
-    {trend && (
-  <span
-    className={`stat-card__trend ${
-      trend.startsWith("-") ? "negative" : "positive"
-    }`}
-  >
+    {trend !== "—" && (
+  <span className="stat-card__trend">
     {trend}
   </span>
 )}
