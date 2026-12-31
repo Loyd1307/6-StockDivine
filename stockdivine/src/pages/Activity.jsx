@@ -12,6 +12,9 @@ import {
 import initialData from "../data/data.json";
 import "../styles/Activity.scss";
 
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faChartLine } from '@fortawesome/free-solid-svg-icons'
+
 const Activity = () => {
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("all");
@@ -73,19 +76,17 @@ const Activity = () => {
     <div className="activity">
 
       {/* En-tête */}
-      <header className="activity__welcome">
-        <div>
-          <h1>Activité</h1>
-          <p>
+      <section className="activity__welcome">
+        <div className="activity__title">
+            <FontAwesomeIcon icon={faChartLine} className="icon" />
+            <h1>Activité</h1>
+        </div>
+        <p>
             Retrouvez l'ensemble des opérations effectuées
             sur votre inventaire.
-          </p>
-        </div>
-
-        <div className="activity__welcome-icon">
-          <ActivityIcon size={24} />
-        </div>
-      </header>
+        </p>
+        
+      </section>
 
       {/* Statistiques */}
       <section className="activity__stats">

@@ -1,7 +1,7 @@
 $primary-color: rgb(15, 16, 65);
 
 p {
-    font-size: 1.25rem;
+    font-size: 1.4rem;
     margin: 0;
     color: $primary-color;}
 
@@ -19,7 +19,7 @@ p {
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-size: 1.2rem;
+  font-size: 1.4rem;
 }
 
 .dashboard__stats {
@@ -29,7 +29,7 @@ p {
 }
 
 .dashboard__box {
-   display: flex;
+  display: flex;
   gap: 1.25rem;
   width: 100%;
   align-items: stretch;
