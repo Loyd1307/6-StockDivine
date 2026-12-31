@@ -1,0 +1,388 @@
+
+$primary-color: rgb(15, 16, 65);
+$secondary-color: #64748B;
+$background-color: #FFFFFF;
+
+$success-color: #16A34A;
+$success-background: #DCFCE7;
+
+$danger-color: #DC2626;
+$danger-background: #FEE2E2;
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 4rem;
+  margin-left: 300px;
+  color: $primary-color;
+
+  // En-tête
+  &__welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+      color: $primary-color;
+      margin: 0;
+    }
+  }
+
+  &__welcome-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #E0E7FF;
+    color: #4F46E5;
+  }
+
+  // Statistiques
+  &__stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: $background-color;
+    border: 2px solid $primary-color;
+    border-radius: 12px;
+
+    &-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: $primary-color;
+      font-size: 0.9rem;
+
+      svg {
+        color: #4F46E5;
+      }
+    }
+
+    strong {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: $primary-color;
+    }
+
+    p {
+      font-size: 0.8rem;
+      color: $primary-color;
+      margin: 0;
+    }
+  }
+
+  // Historique
+  &__history {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: $background-color;
+    border: 2px solid $primary-color;
+    border-radius: 12px;
+
+    &-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      h2 {
+        font-size: 1.2rem;
+        margin: 0 0 0.4rem;
+      }
+
+      p {
+        font-size: 0.9rem;
+        color: $primary-color;
+        margin: 0;
+      }
+    }
+  }
+
+  &__count {
+    padding: 0.5rem 0.75rem;
+    background: #F1F5F9;
+    color: $primary-color;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  // Recherche et filtres
+  &__filters {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__search {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 2px solid $primary-color;
+    border-radius: 8px;
+    color: $primary-color;
+
+    input {
+      width: 100%;
+      border: none;
+      outline: none;
+      font-size: 0.9rem;
+      color: $primary-color;
+      background: transparent;
+
+      &::placeholder {
+        color: #94A3B8;
+      }
+    }
+
+    &:focus-within {
+      border-color: #4F46E5;
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+    }
+  }
+
+  &__select {
+    padding: 0.75rem 1rem;
+    border: 2px solid $primary-color;
+    border-radius: 8px;
+    color: $primary-color;
+    background: $background-color;
+    font-size: 0.9rem;
+    cursor: pointer;
+    outline: none;
+
+    &:focus {
+      border-color: #4F46E5;
+    }
+  }
+
+  // Liste des activités
+  &__list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid $secondary-color;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+
+      &.entry {
+        color: $success-color;
+        background: $success-background;
+      }
+
+      &.exit {
+        color: $danger-color;
+        background: $danger-background;
+      }
+    }
+
+    &-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      width: 100%;
+    }
+
+    &-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+
+      h3 {
+        font-size: 0.95rem;
+        font-weight: 600;
+        margin: 0;
+      }
+
+      p {
+        font-size: 0.9rem;
+        color: $primary-color;
+        margin: 0;
+      }
+    }
+
+    &-note {
+      font-size: 0.8rem;
+      color: $primary-color;
+    }
+
+    &-details {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+  }
+
+  // Badges
+  &__badge {
+    padding: 0.4rem 0.65rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    &.entry {
+      color: $success-color;
+      background: $success-background;
+    }
+
+    &.exit {
+      color: $danger-color;
+      background: $danger-background;
+    }
+  }
+
+  .positive {
+    color: $success-color;
+    font-size: 0.9rem;
+  }
+
+  .negative {
+    color: $danger-color;
+    font-size: 0.9rem;
+  }
+
+  &__date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.3rem;
+    min-width: 115px;
+
+    span {
+      font-size: 0.8rem;
+      color: $primary-color;
+    }
+  }
+
+  // Aucun résultat
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 3rem 1rem;
+    text-align: center;
+    color: $secondary-color;
+
+    h3 {
+      color: $primary-color;
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.85rem;
+    }
+  }
+
+  // Responsive
+  @media (max-width: 1100px) {
+    &__stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    &__item-content {
+      align-items: flex-start;
+    }
+
+    &__item-details {
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+  }
+
+  @media (max-width: 768px) {
+    margin-left: 0;
+    padding: 1.25rem;
+
+    &__stats {
+      grid-template-columns: 1fr;
+    }
+
+    &__filters {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    &__history {
+      padding: 1rem;
+    }
+
+    &__history-header {
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    &__item-content {
+      flex-direction: column;
+    }
+
+    &__item-details {
+      justify-content: flex-start;
+      width: 100%;
+    }
+
+    &__date {
+      align-items: flex-start;
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 1rem;
+
+    &__welcome h1 {
+      font-size: 1.5rem;
+    }
+
+    &__item {
+      gap: 0.75rem;
+    }
+
+    &__item-details {
+      gap: 0.6rem;
+    }
+
+    &__count {
+      font-size: 0.7rem;
+    }
+  }
+}

@@ -7,13 +7,6 @@ $primary-color: rgb(15, 16, 65);
   font-family: monserrat, sans-serif;
 }
 
-h1 {
-  font-size: 36px;
-  margin-bottom: 10px;
-  text-align: center;
-  font-weight: 300px;
-}
-
 .subtitle {
   font-size: 14px;
   border-bottom: 1px solid white;
@@ -33,6 +26,13 @@ h1 {
   height: 100%;
   overflow: auto;
 
+  h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: 300px;
+    }
+
   p {
     color: white;
   }
@@ -46,8 +46,8 @@ h1 {
 
     /* Active/current link */
     &.active {
-      background-color: #04AA6D;
-      color: grey;
+      background-color: #9bb2fc;
+      color: rgb(0, 0, 0);
     }
 
     /* Links on mouse-over */
