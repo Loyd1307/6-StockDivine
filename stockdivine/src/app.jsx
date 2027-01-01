@@ -7,6 +7,7 @@ import Sidebar from './composants/Sidebar.jsx'
 /* React.lazy permet de charger les pages lors de leur ouverture */
 const Dashboard = lazy(() => import("./pages/Dashboard.jsx"));
 const Activity = lazy(() => import("./pages/Activity.jsx"));
+const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 
 const App = () => {
   return (
@@ -22,8 +23,7 @@ const App = () => {
               <Route path="/" element={<Navigate to="/dashboard" replace />} />
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/activity" element={<Activity />} />
-            
-              <Route path="*" element={<Navigate to="/dashboard" replace />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
         </main>
