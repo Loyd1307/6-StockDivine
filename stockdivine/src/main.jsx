@@ -6,7 +6,7 @@ import App from "./app";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/6-StockDivine">
       <App />
     </BrowserRouter>
   </StrictMode>
