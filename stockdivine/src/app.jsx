@@ -1,13 +1,14 @@
+
 import { Routes, Route, Navigate } from 'react-router'
-import { lazy, Suspense } from "react";
+import { lazy, Suspense } from 'react'
 
 import Header from './composants/Header.jsx'
 import Sidebar from './composants/Sidebar.jsx'
 
-/* React.lazy permet de charger les pages lors de leur ouverture */
-const Dashboard = lazy(() => import("./pages/Dashboard.jsx"));
-const Activity = lazy(() => import("./pages/Activity.jsx"));
-const NotFound = lazy(() => import("./pages/NotFound.jsx"));
+/* Chargement différé des pages */
+const Dashboard = lazy(() => import('./pages/Dashboard.jsx'))
+const Activity = lazy(() => import('./pages/Activity.jsx'))
+const NotFound = lazy(() => import('./pages/NotFound.jsx'))
 
 const App = () => {
   return (
@@ -18,18 +19,23 @@ const App = () => {
         <Header />
 
         <main>
-          <Suspense fallback="Loading...">
+          <Suspense fallback={<p>Chargement...</p>}>
             <Routes>
-              <Route path="/" element={<Navigate to="/dashboard" replace />} />
+              <Route
+                path="/"
+                element={<Navigate to="/dashboard" replace />}
+              />
+
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/activity" element={<Activity />} />
+
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
         </main>
       </div>
     </div>
-  );
-};
+  )
+}
 
-export default App;
+export default App
