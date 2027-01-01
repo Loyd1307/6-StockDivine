@@ -5,11 +5,9 @@ import {
   XAxis,
   YAxis,
   CartesianGrid,
-  Tooltip
+  Tooltip,
+  ChartLine
 } from "recharts";
-
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faChartLine } from "@fortawesome/free-solid-svg-icons";
 
 const TopSellingProducts = ({ products, movements }) => {
 
@@ -38,7 +36,7 @@ const TopSellingProducts = ({ products, movements }) => {
   return (
     <div className="top-selling">
         <div className="stock-chart-title">
-            <FontAwesomeIcon icon={faChartLine} />
+            <ChartLine size={25} className="icon" />
             <p>Top 5 des produits les plus vendus</p>
         </div>
 

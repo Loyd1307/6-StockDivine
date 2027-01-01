@@ -10,8 +10,7 @@ import {
 } from "recharts";
 
 import "../styles/StockMovements.scss";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faChartLine } from "@fortawesome/free-solid-svg-icons";
+import { ChartLine } from "lucide-react";
 
 const StockMovementsChart = ({ movements }) => {
 
@@ -44,7 +43,7 @@ const StockMovementsChart = ({ movements }) => {
   return (
     <>
     <div className="stock-chart-title">
-        <FontAwesomeIcon icon={faChartLine} />
+        <ChartLine size={25} className="icon" />
         <p>Activité des 7 derniers jours</p>
     </div>
     <div className="stock-chart">

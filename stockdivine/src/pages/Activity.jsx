@@ -6,14 +6,12 @@ import {
   ArrowDownToLine,
   ArrowUpFromLine,
   Search,
-  Package
+  Package,
+  ChartLine
 } from "lucide-react";
 
 import initialData from "../data/data.json";
 import "../styles/Activity.scss";
-
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faChartLine } from '@fortawesome/free-solid-svg-icons'
 
 const Activity = () => {
   const [search, setSearch] = useState("");
@@ -78,7 +76,7 @@ const Activity = () => {
       {/* En-tête */}
       <section className="activity__welcome">
         <div className="activity__title">
-            <FontAwesomeIcon icon={faChartLine} className="icon" />
+            <ChartLine size={25} className="icon" />
             <h1>Activité</h1>
         </div>
         <p>

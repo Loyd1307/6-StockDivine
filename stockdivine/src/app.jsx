@@ -1,10 +1,12 @@
 import { Routes, Route, Navigate } from 'react-router'
+import { lazy, Suspense } from "react";
 
 import Header from './composants/Header.jsx'
 import Sidebar from './composants/Sidebar.jsx'
 
-import Dashboard from './pages/Dashboard.jsx'
-import Activity from "./pages/Activity.jsx";
+/* React.lazy permet de charger les pages lors de leur ouverture */
+const Dashboard = lazy(() => import("./pages/Dashboard.jsx"));
+const Activity = lazy(() => import("./pages/Activity.jsx"));
 
 const App = () => {
   return (
@@ -15,13 +17,15 @@ const App = () => {
         <Header />
 
         <main>
-          <Routes>
-            <Route path="/" element={<Navigate to="/dashboard" replace />} />
-            <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/activity" element={<Activity />} />
-
-            <Route path="*" element={<Navigate to="/dashboard" replace />} />
-          </Routes>
+          <Suspense fallback="Loading...">
+            <Routes>
+              <Route path="/" element={<Navigate to="/dashboard" replace />} />
+              <Route path="/dashboard" element={<Dashboard />} />
+              <Route path="/activity" element={<Activity />} />
+            
+              <Route path="*" element={<Navigate to="/dashboard" replace />} />
+            </Routes>
+          </Suspense>
         </main>
       </div>
     </div>

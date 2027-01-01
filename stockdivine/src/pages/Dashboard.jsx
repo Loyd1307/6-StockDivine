@@ -6,8 +6,7 @@ import {
   TriangleAlert,
 } from "lucide-react";
 
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faHouse } from "@fortawesome/free-solid-svg-icons";
+import { House } from "lucide-react";
 
 import StatCard from "../composants/StateCard.jsx";
 import StockMovementsChart from "../composants/StockMovements.jsx";
@@ -93,7 +92,7 @@ const Dashboard = () => {
       <h2>Bienvenue Admin StockDivine</h2>
 
       <div className="dashboard__welcome">
-        <FontAwesomeIcon icon={faHouse} />
+        <House size={25} className="icon" />
         <p>Tableau de bord</p>
       </div>
 
