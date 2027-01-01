@@ -52,7 +52,7 @@ const Dashboard = () => {
       description: "Références enregistrées"
     },
     {
-      title: "Quantité en stock",
+      title: "Stock total",
       value: totalQuantity,
       icon: Boxes,
       color: "#059669",
