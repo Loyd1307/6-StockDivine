@@ -1,5 +1,5 @@
 
-name: Deploy Portfolio
+name: Deploy 6-StockDivine
 
 on:
   push:
