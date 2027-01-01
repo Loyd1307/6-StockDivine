@@ -20,7 +20,8 @@ $primary-color: rgb(15, 16, 65);
   &__top {
    display: flex;
    align-items: center;
-   justify-content: space-evenly;
+   gap: 1rem;
+   justify-content: center;
   }
 
   &__icon {
@@ -55,7 +56,7 @@ $primary-color: rgb(15, 16, 65);
 
   &__title {
     color: $primary-color;
-    font-size: 1.2em;
+    font-size: 1.4em;
     margin: 0;
   }
 

@@ -6,8 +6,9 @@ import {
   YAxis,
   CartesianGrid,
   Tooltip,
-  ChartLine
 } from "recharts";
+
+import { ChartLine } from "lucide-react";
 
 const TopSellingProducts = ({ products, movements }) => {
 

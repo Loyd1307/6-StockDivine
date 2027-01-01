@@ -1,22 +1,18 @@
-
 import {
   Package,
   Boxes,
   Euro,
   TriangleAlert,
+  House
 } from "lucide-react";
 
-import { House } from "lucide-react";
-
 import StatCard from "../composants/StateCard.jsx";
-import StockMovementsChart from "../composants/StockMovements.jsx";
-import TopSellingProducts from "../composants/TopSelling.jsx";
+import LazyCharts from "../composants/LazyCharts.jsx";
 
 import initialData from "../data/data.json";
 import "../styles/Dashboard.scss";
 
 const Dashboard = () => {
-  // Récupération des données
   const products = initialData.products || [];
   const movements = initialData.movements || [];
 
@@ -35,18 +31,16 @@ const Dashboard = () => {
   );
 
   const lowStock = products.filter(
-    product => Number(product.quantity || 0) <= Number(product.minStock || 0)
+    product =>
+      Number(product.quantity || 0) <= Number(product.minStock || 0)
   ).length;
 
-  // Formatage du prix en euros
-  const formatPrice = (value) => {
-    return new Intl.NumberFormat("fr-FR", {
+  const formatPrice = value =>
+    new Intl.NumberFormat("fr-FR", {
       style: "currency",
       currency: "EUR"
     }).format(value);
-  };
 
-  // Statistiques du dashboard
   const stats = [
     {
       title: "Total produits",
@@ -88,7 +82,6 @@ const Dashboard = () => {
 
   return (
     <div className="dashboard">
-
       <h2>Bienvenue Admin StockDivine</h2>
 
       <div className="dashboard__welcome">
@@ -96,33 +89,16 @@ const Dashboard = () => {
         <p>Tableau de bord</p>
       </div>
 
-      {/* Statistiques */}
       <section className="dashboard__stats">
-        {stats.map((stat) => (
-          <StatCard
-            key={stat.title}
-            {...stat}
-          />
+        {stats.map(stat => (
+          <StatCard key={stat.title} {...stat} />
         ))}
       </section>
 
-      {/* Graphiques */}
-      <div className="dashboard__box">
-
-        <div className="dashboard__chart">
-          <StockMovementsChart
-            movements={movements}
-          />
-        </div>
-
-        <div className="dashboard__chart">
-          <TopSellingProducts
-            products={products}
-            movements={movements}
-          />
-        </div>
-
-      </div>
+      <LazyCharts
+        products={products}
+        movements={movements}
+      />
     </div>
   );
 };
