@@ -1,5 +1,4 @@
-
-name: Deploy 6-StockDivine
+name: Deploy StockDivine
 
 on:
   push:
@@ -30,17 +29,20 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: stockdivine/package-lock.json
 
       - name: Install dependencies
+        working-directory: stockdivine
         run: npm ci
 
       - name: Build
+        working-directory: stockdivine
         run: npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: stockdivine/dist
 
   deploy:
     environment:
@@ -48,7 +50,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     runs-on: ubuntu-latest
-
     needs: build
 
     steps:
