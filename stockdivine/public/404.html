@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirection...</title>
+    <script>
+      const base = '/6-StockDivine';
+      const path = window.location.pathname;
+
+      const route = path.startsWith(base)
+        ? path.slice(base.length)
+        : path;
+
+      const redirect =
+        route + window.location.search + window.location.hash;
+
+      sessionStorage.setItem('redirect', redirect);
+
+      window.location.replace(base + '/');
+    </script>
+  </head>
+  <body>
+    Redirection...
+  </body>
+</html>

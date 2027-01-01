@@ -5,6 +5,21 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>stockdivine</title>
+    <script>
+      const redirect = sessionStorage.getItem('redirect');
+
+      if (redirect) {
+        sessionStorage.removeItem('redirect');
+
+        const base = '/6-StockDivine';
+
+        window.history.replaceState(
+          null,
+          '',
+          base + redirect
+        );
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
